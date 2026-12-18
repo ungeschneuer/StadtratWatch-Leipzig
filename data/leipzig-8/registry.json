@@ -1,7 +1,7 @@
 {
   "id": "leipzig-8",
   "name": "Wahlperiode VIII",
-  "lastUpdate": "2026-11-19T00:00:00Z",
+  "lastUpdate": "2026-12-17T00:00:00Z",
   "sessions": [
     {
       "id": "2025-12-17",
@@ -292,6 +292,34 @@
       "meetingMinutesUrl": null,
       "approved": false,
       "oparlMeetingId": "https://www.leipzig.sitzung-online.de/oparl/meetings/2004603"
+    },
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "title": "Ratsversammlung I (Beschlussfassung Haushalt)",
+      "youtubeUrl": "",
+      "video": {
+        "url": "https://www.leipzig.de/mediathek/video/aufzeichnung-der-ratsversammlung-vom-16122026",
+        "label": "Mediathek",
+        "playerUrl": "https://start.video-stream-hosting.de/player_videojs_stadtleipzig_vorlesen_untertitel2.html?serverip=62.113.221.14&serverapp=stadtleipzig-vod&smil=2026/Livestream_Stadtrat_Leipzig_-_16_Dezember_2026_-_02-03-20.smil&bgimage=https://www.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/Videos/videopreview_ratsversammlung_20261216.jpg&untertitelAutoaktiv=0&autostart=0"
+      },
+      "meetingMinutesUrl": null,
+      "approved": false,
+      "oparlMeetingId": "https://www.leipzig.sitzung-online.de/oparl/meetings/2004613"
+    },
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "title": "Ratsversammlung II (Fortsetzung)",
+      "youtubeUrl": "",
+      "video": {
+        "url": "https://www.leipzig.de/mediathek/video/aufzeichnung-der-ratsversammlung-vom-17122026",
+        "label": "Mediathek",
+        "playerUrl": "https://start.video-stream-hosting.de/player_videojs_stadtleipzig_vorlesen_untertitel2.html?serverip=62.113.221.14&serverapp=stadtleipzig-vod&smil=2026/Livestream_Stadtrat_Leipzig_-_17_Dezember_2026_-_02-08-56.smil&bgimage=https://www.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/Videos/Videopreview_Ratsversammlung_2026-12-17.jpg&untertitelAutoaktiv=0&autostart=0"
+      },
+      "meetingMinutesUrl": null,
+      "approved": false,
+      "oparlMeetingId": "https://www.leipzig.sitzung-online.de/oparl/meetings/2004602"
     }
   ],
   "factions": [

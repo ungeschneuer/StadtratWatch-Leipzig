@@ -118,6 +118,20 @@
       "cases": 3,
       "open": 3,
       "reviewed": 0
+    },
+    {
+      "sessionId": "2026-12-16",
+      "videoAvailable": true,
+      "cases": 23,
+      "open": 23,
+      "reviewed": 0
+    },
+    {
+      "sessionId": "2026-12-17",
+      "videoAvailable": true,
+      "cases": 8,
+      "open": 8,
+      "reviewed": 0
     }
   ]
 }
