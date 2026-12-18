@@ -310,6 +310,42 @@
       "subtitleSha256": "3e2d82b78cead7d205ab70a59e6a7c5fd8ebe925be0b4546094e25e4a6a0ba10",
       "firstSeen": "2026-11-24",
       "goneSince": null
+    },
+    {
+      "sessionId": "2026-12-16",
+      "date": "2026-12-16",
+      "oparlMeetingId": "https://www.leipzig.sitzung-online.de/oparl/meetings/2004613",
+      "meetingName": "Ratsversammlung I (Beschlussfassung Haushalt)",
+      "mediathekUrl": "https://www.leipzig.de/mediathek/video/aufzeichnung-der-ratsversammlung-vom-16122026",
+      "pageTitle": "Aufzeichnung der Ratsversammlung vom 16.12.2026 - Stadt Leipzig",
+      "playerUrl": "https://start.video-stream-hosting.de/player_videojs_stadtleipzig_vorlesen_untertitel2.html?serverip=62.113.221.14&serverapp=stadtleipzig-vod&smil=2026/Livestream_Stadtrat_Leipzig_-_16_Dezember_2026_-_02-03-20.smil&bgimage=https://www.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/Videos/videopreview_ratsversammlung_20261216.jpg&untertitelAutoaktiv=0&autostart=0",
+      "serverApp": "stadtleipzig-vod",
+      "streamName": "2026/Livestream_Stadtrat_Leipzig_-_16_Dezember_2026_-_02-03-20.smil",
+      "hlsUrl": "https://h056.video-stream-hosting.de/stadtleipzig-vod/_definst_/smil:2026/Livestream_Stadtrat_Leipzig_-_16_Dezember_2026_-_02-03-20.smil/playlist.m3u8",
+      "durationSeconds": 26108,
+      "subtitleUrl": "https://hd001.video-stream-hosting.de/vtt/stadtleipzig/swzomgq66c35dpyce7b1xsee9rsa991g.vtt",
+      "subtitleFile": "2026-12-16/subtitles-2026-12-16.vtt",
+      "subtitleSha256": "77c285800b472cf6981fdf0cf59853a8c5876e7cb773005caa9e8cf2ed0648a2",
+      "firstSeen": "2026-12-18",
+      "goneSince": null
+    },
+    {
+      "sessionId": "2026-12-17",
+      "date": "2026-12-17",
+      "oparlMeetingId": "https://www.leipzig.sitzung-online.de/oparl/meetings/2004602",
+      "meetingName": "Ratsversammlung II (Fortsetzung)",
+      "mediathekUrl": "https://www.leipzig.de/mediathek/video/aufzeichnung-der-ratsversammlung-vom-17122026",
+      "pageTitle": "Aufzeichnung der Ratsversammlung vom 17.12.2026 - Stadt Leipzig",
+      "playerUrl": "https://start.video-stream-hosting.de/player_videojs_stadtleipzig_vorlesen_untertitel2.html?serverip=62.113.221.14&serverapp=stadtleipzig-vod&smil=2026/Livestream_Stadtrat_Leipzig_-_17_Dezember_2026_-_02-08-56.smil&bgimage=https://www.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/Videos/Videopreview_Ratsversammlung_2026-12-17.jpg&untertitelAutoaktiv=0&autostart=0",
+      "serverApp": "stadtleipzig-vod",
+      "streamName": "2026/Livestream_Stadtrat_Leipzig_-_17_Dezember_2026_-_02-08-56.smil",
+      "hlsUrl": "https://h056.video-stream-hosting.de/stadtleipzig-vod/_definst_/smil:2026/Livestream_Stadtrat_Leipzig_-_17_Dezember_2026_-_02-08-56.smil/playlist.m3u8",
+      "durationSeconds": 25015,
+      "subtitleUrl": null,
+      "subtitleFile": null,
+      "subtitleSha256": null,
+      "firstSeen": "2026-12-18",
+      "goneSince": null
     }
   ]
 }
