@@ -122,15 +122,15 @@
     {
       "sessionId": "2026-12-16",
       "videoAvailable": true,
-      "cases": 23,
-      "open": 23,
+      "cases": 21,
+      "open": 21,
       "reviewed": 0
     },
     {
       "sessionId": "2026-12-17",
       "videoAvailable": true,
-      "cases": 8,
-      "open": 8,
+      "cases": 7,
+      "open": 7,
       "reviewed": 0
     }
   ]
