@@ -2705,9 +2705,10 @@
     "votingSubject": {
       "agendaItem": "9.2.2",
       "motionId": "VIII-HP-20096-NF-02",
-      "title": "Anpassung von Miet- und Pachtverträgen (HSK)",
+      "title": "Europäische Woche der Mobilität bedarfsgerecht finanzieren (HSK)",
       "type": "Sonstige",
-      "authors": []
+      "authors": [],
+      "oparlAgendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222750"
     },
     "votes": [
       {
@@ -2996,8 +2997,7 @@
       }
     ],
     "presentMembers": 61,
-    "reviewStatus": "needs-review",
-    "reviewCase": true
+    "reviewStatus": "provisional"
   },
   {
     "votingFilename": "2026-12-17-012.png",
@@ -5105,10 +5105,10 @@
     "votingSubject": {
       "agendaItem": "6.13.4",
       "motionId": "VIII-HP-20272",
-      "title": "Wortprotokoll dauerhaft sichern – Transparenz, Nachvollziehbarkeit und historische Dokumentation der Ratsarbeit erhalten (HSK)",
+      "title": "Haushaltsstrukturkonzept 2027 - 2031 - Maßnahme VII-07 „Speisenversorgung – Übertragung der Teilkosten an die Eltern“",
       "type": "Sonstige",
       "authors": [],
-      "oparlAgendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221785"
+      "oparlAgendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220290"
     },
     "votes": [
       {

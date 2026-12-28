@@ -9,7 +9,7 @@
     "extractorVersion": 1
   },
   "agenda": {
-    "readAt": "2026-12-18T12:35:28.828Z",
+    "readAt": "2026-12-28T17:28:01.367Z",
     "itemIds": [
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218383",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218384",
@@ -397,8 +397,6 @@
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220163",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220164",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220165",
-      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220167",
-      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220168",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220169",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220170",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220171",
@@ -901,17 +899,18 @@
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222971",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222972",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223563",
-      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223585"
+      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223585",
+      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223657"
     ]
   },
   "summary": {
     "votings": 56,
     "verified": 0,
     "corrected": 0,
-    "provisional": 46,
+    "provisional": 47,
     "reviewed": 0,
     "unresolved": 0,
-    "needs-review": 8,
+    "needs-review": 7,
     "skipped": 0,
     "discarded": 2
   },
@@ -7589,10 +7588,10 @@
         "title": "Anpassung von Miet- und Pachtverträgen (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222629",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Anpassung des Verfahrens zur Schulbaustrategie",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222750",
+        "number": "9.2.2",
+        "isParentAgendaItem": false,
+        "name": "Europäische Woche der Mobilität bedarfsgerecht finanzieren (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -8217,8 +8216,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.2 is not in OParl; paper VIII-HP-20096-NF-02 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.2"
         },
         {
           "check": "result-shown-long-enough",
@@ -8236,8 +8235,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 11,
@@ -12925,10 +12924,10 @@
         "title": "Wortprotokoll dauerhaft sichern — Transparenz, Nachvollziehbarkei und historische Dokumentation der Ratsarbeit erhalten (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221785",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220290",
         "number": "6.13.4",
         "isParentAgendaItem": false,
-        "name": "Wortprotokoll dauerhaft sichern – Transparenz, Nachvollziehbarkeit und historische Dokumentation der Ratsarbeit erhalten (HSK)",
+        "name": "Haushaltsstrukturkonzept 2027 - 2031 - Maßnahme VII-07 „Speisenversorgung – Übertragung der Teilkosten an die Eltern“",
         "result": null,
         "paperReference": null
       },

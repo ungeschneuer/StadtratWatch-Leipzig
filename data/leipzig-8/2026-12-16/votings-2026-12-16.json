@@ -9,7 +9,7 @@
     "extractorVersion": 1
   },
   "agenda": {
-    "readAt": "2026-12-18T11:56:06.116Z",
+    "readAt": "2026-12-28T16:59:41.639Z",
     "itemIds": [
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218383",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218384",
@@ -397,8 +397,6 @@
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220163",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220164",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220165",
-      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220167",
-      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220168",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220169",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220170",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220171",
@@ -901,17 +899,18 @@
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222971",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222972",
       "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223563",
-      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223585"
+      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223585",
+      "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2223657"
     ]
   },
   "summary": {
     "votings": 93,
     "verified": 0,
     "corrected": 0,
-    "provisional": 67,
+    "provisional": 69,
     "reviewed": 0,
     "unresolved": 0,
-    "needs-review": 23,
+    "needs-review": 21,
     "skipped": 2,
     "discarded": 1
   },
@@ -3637,10 +3636,10 @@
         "title": "Haushaltsstrukturkonzept 2027 - 2031 - Änderung der zur Haushaltssatzungen 2027 und 2028 Anlage Il sowie AA zur DS-03308 (Hauvisshaltegeicherunaskanzent) Salhethindıung des Stadtratae‘"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220258",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219786",
         "number": "5.20.2",
         "isParentAgendaItem": false,
-        "name": "Haushaltsstrukturkonzept 2027 - 2031 - Änderung der zur Haushaltssatzungen 2027 und 2028 Anlage II sowie ÄA zur DS-03308 (Haushaltssicherungskonzept) „Selbstbindung des Stadtrates“",
+        "name": "Fonds für Handwerksförderung",
         "result": null,
         "paperReference": null
       },
@@ -5667,10 +5666,10 @@
         "title": "Erhöhung der Einnahmen aus der Vergnügungssteuer"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221646",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219788",
         "number": "5.1.2",
         "isParentAgendaItem": false,
-        "name": "Erhöhung der Einnahmen aus der Vergnügungssteuer",
+        "name": "Pop-Up-Store integrierte Bürgerservice-Einheit",
         "result": null,
         "paperReference": null
       },
@@ -6346,10 +6345,10 @@
         "title": "Projektassistenz für die Koordinierungs- und Interventionsstelle gegen häusliche Gewalt und Stalking Leipzig (KIS)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221655",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221813",
         "number": "5.21.74",
         "isParentAgendaItem": false,
-        "name": "Projektassistenz für die Koordinierungs- und Interventionsstelle gegen häusliche Gewalt und Stalking Leipzig (KIS)",
+        "name": "Rücknahme der Stellenreduzierung im Stellenplan (HSK - ASK-01)",
         "result": null,
         "paperReference": null
       },
@@ -7025,10 +7024,10 @@
         "title": "Unabhängige Beteiligungs- und Beschwerdestelle für Personen in Gemeinschaftsunterkünften erhalten (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220183",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220185",
         "number": "5.21.64",
         "isParentAgendaItem": false,
-        "name": "Unabhängige Beteiligungs- und Beschwerdestelle für Personen in Gemeinschaftsunterkünften erhalten (HSK)",
+        "name": "Sicherung und bedarfsgerechte Weiterentwicklung der Sozialbetreuung in Gemeinschaftsunterkünften – keine Reduzierung des Betreuungsschlüssels (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -7704,10 +7703,10 @@
         "title": "Umsetzung des Erinnerungskulturkonzepts (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221811",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221809",
         "number": "5.21.70",
         "isParentAgendaItem": false,
-        "name": "Umsetzung des Erinnerungskulturkonzepts (HSK)",
+        "name": "Außendienst Ordnungsamt aufstocken (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -8383,10 +8382,10 @@
         "title": "Ukraine-Hilfe: Sprachmittlung erhalten (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220190",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220204",
         "number": "5.21.58",
         "isParentAgendaItem": false,
-        "name": "Ukraine-Hilfe:  Sprachmittlung erhalten (HSK)",
+        "name": "Demenzberatung erhalten (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -9062,10 +9061,10 @@
         "title": "Demenzberatung erhalten (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220204",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220202",
         "number": "5.21.56",
         "isParentAgendaItem": false,
-        "name": "Demenzberatung erhalten (HSK)",
+        "name": "Erhaltung Leipziger Hausbesuche im Rahmen der offenen Seniorenarbeit (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -9741,10 +9740,10 @@
         "title": "Gemeinsamer Antrag Soziales, Gesundheit Vielfalt"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220260",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221653",
         "number": "5.21.8",
         "isParentAgendaItem": false,
-        "name": "Gemeinsamer Antrag Soziales, Gesundheit & Vielfalt",
+        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -10420,10 +10419,10 @@
         "title": "Gemeinsamer Antrag Soziales, Gesundheit Vielfalt"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220260",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221653",
         "number": "5.21.8",
         "isParentAgendaItem": false,
-        "name": "Gemeinsamer Antrag Soziales, Gesundheit & Vielfalt",
+        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -11104,10 +11103,10 @@
         "title": "Gemeinsamer Antrag Soziales, Gesundheit Vielfalt"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220260",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221653",
         "number": "5.21.8",
         "isParentAgendaItem": false,
-        "name": "Gemeinsamer Antrag Soziales, Gesundheit & Vielfalt",
+        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -11783,10 +11782,10 @@
         "title": "Gemeinsamer Antrag Soziales, Gesundheit Vielfalt"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220260",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221653",
         "number": "5.21.8",
         "isParentAgendaItem": false,
-        "name": "Gemeinsamer Antrag Soziales, Gesundheit & Vielfalt",
+        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -12462,10 +12461,10 @@
         "title": "Gemeinsamer Antrag Soziales, Gesundheit Vielfalt"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220260",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221653",
         "number": "5.21.8",
         "isParentAgendaItem": false,
-        "name": "Gemeinsamer Antrag Soziales, Gesundheit & Vielfalt",
+        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -13141,10 +13140,10 @@
         "title": "LeipzigPass MobilCard (LPMC) im Preis stabil halten! (HSK"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220251",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220261",
         "number": "5.21.11",
         "isParentAgendaItem": false,
-        "name": "LeipzigPass MobilCard (LPMC) im Preis stabil halten! (HSK)",
+        "name": "Bewohnerparken verbessern statt nur verteuern – Gebühren begrenzen und Verfahren digitalisieren",
         "result": null,
         "paperReference": null
       },
@@ -13820,10 +13819,10 @@
         "title": "Rücknahme der Stellenreduzierung im Stellenplan (HSK - ASK-01)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221813",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221811",
         "number": "5.21.72",
         "isParentAgendaItem": false,
-        "name": "Rücknahme der Stellenreduzierung im Stellenplan (HSK - ASK-01)",
+        "name": "Umsetzung des Erinnerungskulturkonzepts (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -14499,10 +14498,10 @@
         "title": "Leipziger Demokratie-Infrastruktur sichern (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220210",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220208",
         "number": "5.21.50",
         "isParentAgendaItem": false,
-        "name": "Leipziger Demokratie-Infrastruktur sichern (HSK)",
+        "name": "Erhalt der Beschwerdestelle Gemeinschaftsunterkunft (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -15178,10 +15177,10 @@
         "title": "Eine moderne Verwaltung handelt proaktiv und transparent — Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221653",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221651",
         "number": "5.21.6",
         "isParentAgendaItem": false,
-        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
+        "name": "Engagement von Bürgerschaft und Vereinen im Umweltbereich stärken (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -15857,10 +15856,10 @@
         "title": "Anhebung der Brauchtumsmittel (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220225",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220223",
         "number": "5.21.36",
         "isParentAgendaItem": false,
-        "name": "Anhebung der Brauchtumsmittel (HSK)",
+        "name": "Erzieherausbildung Kitas freier Träger absenken (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -16536,10 +16535,10 @@
         "title": "Bewohnerparken verbessern statt nur verteuern —- Gebühren begrenzen und Verfahren digitalisieren"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220261",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221654",
         "number": "5.21.9",
         "isParentAgendaItem": false,
-        "name": "Bewohnerparken verbessern statt nur verteuern – Gebühren begrenzen und Verfahren digitalisieren",
+        "name": "Eine moderne Verwaltung handelt proaktiv und transparent – Weiterentwicklung des Open Data-Portal Leipzig sichern (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -17887,10 +17886,10 @@
         "title": "Reduzierung des Klimareferats"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220144",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220150",
         "number": "5.4.1",
         "isParentAgendaItem": false,
-        "name": "Reduzierung des Klimareferats",
+        "name": "Doppelförderungen vermeiden – Mittel für den Klimaschutz gezielt einsetzen",
         "result": null,
         "paperReference": null
       },
@@ -18566,10 +18565,10 @@
         "title": "Anschubfinanzierung für eine kommunale Energieagentur"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220148",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220146",
         "number": "5.4.5",
         "isParentAgendaItem": false,
-        "name": "Anschubfinanzierung für eine kommunale Energieagentur",
+        "name": "Klimaziele harmonisieren, Effekte investieren",
         "result": null,
         "paperReference": null
       },
@@ -19245,10 +19244,10 @@
         "title": "Streichung der Klimabilanzierung im Kulturdezernat"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220100",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220114",
         "number": "5.8.16",
         "isParentAgendaItem": false,
-        "name": "Streichung der Klimabilanzierung im Kulturdezernat",
+        "name": "Keine dauerhafte Finanzierung von Kulturzentren mit einseitiger politischer Ausrichtung!",
         "result": null,
         "paperReference": null
       },
@@ -19924,10 +19923,10 @@
         "title": "Freiheits- und Einheitsdenkmal streichen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220102",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220113",
         "number": "5.8.6",
         "isParentAgendaItem": false,
-        "name": "Freiheits- und Einheitsdenkmal streichen",
+        "name": "Wiederaufführung von ‘LEIPZIG 1813 – in den Wirren der Völkerschlacht’ im Panometer Leipzig",
         "result": null,
         "paperReference": null
       },
@@ -20603,10 +20602,10 @@
         "title": "Strategisches Flächenankaufsprogramm"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220065",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220060",
         "number": "5.11.11",
         "isParentAgendaItem": false,
-        "name": "Strategisches Flächenankaufsprogramm",
+        "name": "Sanierung kommunaler Liegenschaft in Lößnig",
         "result": null,
         "paperReference": null
       },
@@ -21282,10 +21281,10 @@
         "title": "Erhalten ist günstiger als retten — Studio Lößnig sichern und weiterentwickeln (ErgHH)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220070",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220076",
         "number": "5.11.5",
         "isParentAgendaItem": false,
-        "name": "Erhalten ist günstiger als retten – Studio Lößnig sichern und weiterentwickeln (ErgHH)",
+        "name": "Veräußerung ungenutzter Villen",
         "result": null,
         "paperReference": null
       },
@@ -21961,10 +21960,10 @@
         "title": "Erhalten ist günstiger als retten — Studio Lößnig sichern und weiterentwickeln (ErgHH)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220070",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220076",
         "number": "5.11.5",
         "isParentAgendaItem": false,
-        "name": "Erhalten ist günstiger als retten – Studio Lößnig sichern und weiterentwickeln (ErgHH)",
+        "name": "Veräußerung ungenutzter Villen",
         "result": null,
         "paperReference": null
       },
@@ -22640,10 +22639,10 @@
         "title": "Erhalten ist günstiger als retten — Studio Lößnig sichern und weiterentwickeln (ErgHH)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220070",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220076",
         "number": "5.11.5",
         "isParentAgendaItem": false,
-        "name": "Erhalten ist günstiger als retten – Studio Lößnig sichern und weiterentwickeln (ErgHH)",
+        "name": "Veräußerung ungenutzter Villen",
         "result": null,
         "paperReference": null
       },
@@ -23319,10 +23318,10 @@
         "title": "Veräußerung ungenutzter Villen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220076",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220086",
         "number": "5.11.4",
         "isParentAgendaItem": false,
-        "name": "Veräußerung ungenutzter Villen",
+        "name": "Bereitstellung von Mitteln für die Instandsetzung der äußeren Hülle (Dach, Fassade, Wildbewuchsbeseitigung) des Tanztheaters Leipzig in der Johannes-R.-Becher-Straße 22",
         "result": null,
         "paperReference": null
       },
@@ -23998,10 +23997,10 @@
         "title": "Veräußerung ungenutzter Villen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220076",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220086",
         "number": "5.11.4",
         "isParentAgendaItem": false,
-        "name": "Veräußerung ungenutzter Villen",
+        "name": "Bereitstellung von Mitteln für die Instandsetzung der äußeren Hülle (Dach, Fassade, Wildbewuchsbeseitigung) des Tanztheaters Leipzig in der Johannes-R.-Becher-Straße 22",
         "result": null,
         "paperReference": null
       },
@@ -28751,10 +28750,10 @@
         "title": "Ersatzbeschaffung Digitaler Endgeräte an Schulen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219942",
-        "number": "5.16.1",
-        "isParentAgendaItem": false,
-        "name": "Ersatzbeschaffung Digitaler Endgeräte an Schulen",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218470",
+        "number": "5.16",
+        "isParentAgendaItem": true,
+        "name": "Kategorie \"Kindertagesstätten\"",
         "result": null,
         "paperReference": null
       },
@@ -29386,8 +29385,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": true,
-          "detail": "heading TOP 5.16.1"
+          "passed": false,
+          "detail": "heading TOP 5.16.1 is not in OParl; paper VIII-HP-20254 does not derive from the parent's paper unknown"
         },
         {
           "check": "result-shown-long-enough",
@@ -29410,8 +29409,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "provisional",
-      "status": "provisional"
+      "checkStatus": "needs-review",
+      "status": "needs-review"
     },
     {
       "index": 42,
@@ -29430,10 +29429,10 @@
         "title": "Anschubfinanzierung für zwei Taubenschläge"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219925",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219927",
         "number": "5.23.3",
         "isParentAgendaItem": false,
-        "name": "Anschubfinanzierung für zwei Taubenschläge",
+        "name": "Preisgelder bei städtischen Auszeichnungen künftig durch Sponsoren finanzieren",
         "result": null,
         "paperReference": null
       },
@@ -30109,10 +30108,10 @@
         "title": "„Was man liebt, das schützt man“ — Baumerhalt in Leipzig stären"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221649",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219887",
         "number": "5.7.4",
         "isParentAgendaItem": false,
-        "name": "„Was man liebt, das schützt man“ – Baumerhalt in Leipzig stärken",
+        "name": "Aufwertung der historischen Parkanlage entlang der verfüllten Rödel",
         "result": null,
         "paperReference": null
       },
@@ -34164,10 +34163,10 @@
         "title": "Weiterer Ausbau der Park and Ride-Infrastruktur"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219789",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221775",
         "number": "5.15.14",
         "isParentAgendaItem": false,
-        "name": "Weiterer Ausbau der Park and Ride-Infrastruktur",
+        "name": "Einheitliche Zeitfenster für Parkraumbewirtschaftung",
         "result": null,
         "paperReference": null
       },
@@ -34843,10 +34842,10 @@
         "title": "Mittel für eine Wohnungstauschbörse der LWB"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219777",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219776",
         "number": "5.13.2",
         "isParentAgendaItem": false,
-        "name": "Mittel für eine Wohnungstauschbörse der LWB",
+        "name": "Bürgerämter stärken - Aufhebung der Sozialen Erhaltungssatzungen",
         "result": null,
         "paperReference": null
       },
@@ -35522,10 +35521,10 @@
         "title": "Förderung der Zivilgesellschaft (Demokratieförderung) auf Drittmittel konzentrieren"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220319",
-        "number": "5.18.8",
-        "isParentAgendaItem": false,
-        "name": "Demokratie macht Schule - politische Bildung an Leipziger Schulen stärken",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218474",
+        "number": "5.18",
+        "isParentAgendaItem": true,
+        "name": "Kategorie \"Kinder/Jugend/Familie\"",
         "result": null,
         "paperReference": null
       },
@@ -36157,8 +36156,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": true,
-          "detail": "heading TOP 5.18.8"
+          "passed": false,
+          "detail": "heading TOP 5.18.8 is not in OParl; paper VIII-HP-20311 does not derive from the parent's paper unknown"
         },
         {
           "check": "result-shown-long-enough",
@@ -36181,8 +36180,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "provisional",
-      "status": "provisional"
+      "checkStatus": "needs-review",
+      "status": "needs-review"
     },
     {
       "index": 52,
@@ -36201,10 +36200,10 @@
         "title": "Veränderungen in der Migrationspolitik — Hilfen für Asylbewerber neu bemessen (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220380",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220246",
         "number": "5.21.17",
         "isParentAgendaItem": false,
-        "name": "Veränderungen in der Migrationspolitik – Hilfen für Asylbewerber neu bemessen (HSK)",
+        "name": "Zukunftsfähige Personalentwicklung (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -36880,10 +36879,10 @@
         "title": "Ukraine-Hilfe auf Bundesebene finanzieren — kommunale Kernaufgaben sichern! (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220239",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220237",
         "number": "5.21.30",
         "isParentAgendaItem": false,
-        "name": "Ukraine-Hilfe auf Bundesebene finanzieren – kommunale Kernaufgaben sichern! (HSK)",
+        "name": "Budget für Sozialticket anpassen (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -37559,10 +37558,10 @@
         "title": "Doppelförderungen vermeiden — Mittel für den Klimaschutz gezielt einsetzen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220150",
-        "number": "5.3.23",
-        "isParentAgendaItem": false,
-        "name": "Doppelförderungen vermeiden – Mittel für den Klimaschutz gezielt einsetzen",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218440",
+        "number": "5.3",
+        "isParentAgendaItem": true,
+        "name": "Kategorie \"Personal/Stellen\"",
         "result": null,
         "paperReference": null
       },
@@ -38194,8 +38193,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": true,
-          "detail": "heading TOP 5.3.23"
+          "passed": false,
+          "detail": "heading TOP 5.3.23 is not in OParl; paper VIII-HP-20310 does not derive from the parent's paper unknown"
         },
         {
           "check": "result-shown-long-enough",
@@ -38218,8 +38217,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "provisional",
-      "status": "provisional"
+      "checkStatus": "needs-review",
+      "status": "needs-review"
     },
     {
       "index": 55,
@@ -38238,10 +38237,10 @@
         "title": "Keine dauerhafte Finanzierung von Kulturzentren mit einseitiger politischer Ausrichtung!"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220122",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220121",
         "number": "5.8.14",
         "isParentAgendaItem": false,
-        "name": "Keine dauerhafte Finanzierung von Kulturzentren mit einseitiger politischer Ausrichtung!",
+        "name": "Förderung der Freien Kunst und Kultur an die Haushaltslage anpassen!",
         "result": null,
         "paperReference": null
       },
@@ -38917,10 +38916,10 @@
         "title": "Keine Weiterführung der Finanzierung der Koordinierungsstelle Nachtkultur im Nachtrat Leipzig durch die Stadt Leipzig"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220119",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220105",
         "number": "5.8.10",
         "isParentAgendaItem": false,
-        "name": "Keine Weiterführung der Finanzierung der Koordinierungsstelle Nachtkultur im Nachtrat Leipzig durch die Stadt Leipzig",
+        "name": "Aussetzung des Budgets für die Richtlinie \"Kunst am Bau\"",
         "result": null,
         "paperReference": null
       },
@@ -39596,10 +39595,10 @@
         "title": "Förderung der Freien Kunst und Kultur an die Haushaltslage anpassen!"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220120",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220106",
         "number": "5.8.12",
         "isParentAgendaItem": false,
-        "name": "Förderung der Freien Kunst und Kultur an die Haushaltslage anpassen!",
+        "name": "Keine Weiterführung der Finanzierung der Koordinierungsstelle Nachtkultur im Nachtrat Leipzig durch die Stadt Leipzig",
         "result": null,
         "paperReference": null
       },
@@ -40275,10 +40274,10 @@
         "title": "Ungenutzte städtische Immobilien veräußern — Haushalt entlasten und Wohneigentum schaffen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220074",
-        "number": "5.10.5",
-        "isParentAgendaItem": false,
-        "name": "Ungenutzte städtische Immobilien veräußern – Haushalt entlasten und Wohneigentum schaffen",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218458",
+        "number": "5.10",
+        "isParentAgendaItem": true,
+        "name": "Kategorie \"Migration/Integration\"",
         "result": null,
         "paperReference": null
       },
@@ -40910,8 +40909,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": true,
-          "detail": "heading TOP 5.10.5"
+          "passed": false,
+          "detail": "heading TOP 5.10.5 is not in OParl; paper VIII-HP-20312 does not derive from the parent's paper unknown"
         },
         {
           "check": "result-shown-long-enough",
@@ -40934,8 +40933,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "provisional",
-      "status": "provisional"
+      "checkStatus": "needs-review",
+      "status": "needs-review"
     },
     {
       "index": 59,
@@ -43670,10 +43669,10 @@
         "title": "Preisgelder bei städtischen Auszeichnungen künftig durch Sponsoren finanzieren"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219927",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219931",
         "number": "5.23.1",
         "isParentAgendaItem": false,
-        "name": "Preisgelder bei städtischen Auszeichnungen künftig durch Sponsoren finanzieren",
+        "name": "Förderung und Finanzierung von Festen, Festivals, Veranstaltungsreihen und Preisverleihungen bündeln und begrenzen",
         "result": null,
         "paperReference": null
       },
@@ -47058,10 +47057,10 @@
         "title": "Haushaltsstrukturkonzept 2027 - 2031 - Maßnahme VIl-07 „Speisenversorgung - Übertragung der Teilkosten an die Eltern“"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220290",
-        "number": "6.12.2",
-        "isParentAgendaItem": false,
-        "name": "Haushaltsstrukturkonzept 2027 - 2031 - Maßnahme VII-07 „Speisenversorgung – Übertragung der Teilkosten an die Eltern“",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218527",
+        "number": "6.12",
+        "isParentAgendaItem": true,
+        "name": "Kategorie \"Wirtschaft/Arbeit\"",
         "result": null,
         "paperReference": null
       },
@@ -47693,8 +47692,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": true,
-          "detail": "heading TOP 6.12.2"
+          "passed": false,
+          "detail": "heading TOP 6.12.2 is not in OParl; paper VIII-HP-20329 does not derive from the parent's paper unknown"
         },
         {
           "check": "result-shown-long-enough",
@@ -47717,8 +47716,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "provisional",
-      "status": "provisional"
+      "checkStatus": "needs-review",
+      "status": "needs-review"
     },
     {
       "index": 69,
@@ -47737,10 +47736,10 @@
         "title": "Springerpool für Kitas, Horte und BTA in kommunaler Trägerschaft"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2221778",
-        "number": "6.3.26",
-        "isParentAgendaItem": false,
-        "name": "Springerpool für Kitas, Horte und BTA in kommunaler Trägerschaft",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218499",
+        "number": "6.3",
+        "isParentAgendaItem": true,
+        "name": "Kategorie \"Stadtgrün und Gewässer\"",
         "result": null,
         "paperReference": null
       },
@@ -48365,8 +48364,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": true,
-          "detail": "heading TOP 6.3.26"
+          "passed": false,
+          "detail": "heading TOP 6.3.26 is not in OParl; paper VIII-HP-20148 does not derive from the parent's paper unknown"
         },
         {
           "check": "result-shown-long-enough",
@@ -48384,8 +48383,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "provisional",
-      "status": "provisional"
+      "checkStatus": "needs-review",
+      "status": "needs-review"
     },
     {
       "index": 70,
@@ -49076,10 +49075,10 @@
         "title": "Außendienst Ordnungsamt aufstocken (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222805",
+        "number": "9.2.13",
+        "isParentAgendaItem": false,
+        "name": "Mehrbedarf im Bereich der Förderung der Vereine und Verbände der Kinder- und Jugendförderung zur Sicherung der Angebote und Projekte in der Jugendhilfe",
         "result": null,
         "paperReference": null
       },
@@ -49711,8 +49710,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.13 is not in OParl; paper VIII-HP-20091-NF-02 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.13"
         },
         {
           "check": "result-shown-long-enough",
@@ -49735,8 +49734,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 72,
@@ -49755,10 +49754,10 @@
         "title": "Verwaltung bürgernah, effizient und zukunftsfähig aufstellen (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222756",
+        "number": "9.2.7",
+        "isParentAgendaItem": false,
+        "name": "Nicht bei der Sozialen Betreuung von schutzsuchenden Menschen sparen:  Betreuungsschlüssel stabil halten (HSK)!",
         "result": null,
         "paperReference": null
       },
@@ -50390,8 +50389,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.7 is not in OParl; paper VIII-HP-20297-HP-02 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.7"
         },
         {
           "check": "result-shown-long-enough",
@@ -50414,8 +50413,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 73,
@@ -50434,10 +50433,10 @@
         "title": "Weiterführung der „Lernkurve Leipzig“"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222428",
+        "number": "9.2.9",
+        "isParentAgendaItem": false,
+        "name": "Außendienst Ordnungsamt aufstocken (HSK)",
         "result": null,
         "paperReference": null
       },
@@ -51069,8 +51068,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.9 is not in OParl; paper VIII-HP-20344 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.9"
         },
         {
           "check": "result-shown-long-enough",
@@ -51093,8 +51092,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 74,
@@ -51113,10 +51112,10 @@
         "title": "Nicht bei der Sozialen Betreuung von schutzsuchenden Menschen sparen: Betreuungsschlüssel stabil halten (HSK)!"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222429",
+        "number": "9.2.11",
+        "isParentAgendaItem": false,
+        "name": "Transparentes und bürgernahes Rathaus durch Bürgerinformation erhalten",
         "result": null,
         "paperReference": null
       },
@@ -51748,8 +51747,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.11 is not in OParl; paper VIII-HP-20346 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.11"
         },
         {
           "check": "result-shown-long-enough",
@@ -51772,8 +51771,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 75,
@@ -51792,10 +51791,10 @@
         "title": "Europäische Woche der Mobilität bedarfsgerecht finanzieren (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222754",
+        "number": "9.2.5",
+        "isParentAgendaItem": false,
+        "name": "Weiterführung der „Lernkurve Leipzig“",
         "result": null,
         "paperReference": null
       },
@@ -52427,8 +52426,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.5 is not in OParl; paper VIII-HP-20184-NF-02 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.5"
         },
         {
           "check": "result-shown-long-enough",
@@ -52451,8 +52450,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 76,
@@ -52471,10 +52470,10 @@
         "title": "Engagement von Bürgerschaft und Vereinen im Umweltbereic stärken (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222753",
+        "number": "9.2.4",
+        "isParentAgendaItem": false,
+        "name": "Parkraumbewirtschaftung in die Zukunft führen",
         "result": null,
         "paperReference": null
       },
@@ -53099,8 +53098,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.4 is not in OParl; paper VIII-HP-20158-NF-02 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.4"
         },
         {
           "check": "result-shown-long-enough",
@@ -53118,8 +53117,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 77,
@@ -54482,10 +54481,10 @@
         "title": "Mehrbedarf im Bereich der Förderung der Vereine und Verbände de Kinder- und Jugendförderung zur Sicherung der Angebote und Projekte in der AJucenchilfe"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222700",
+        "number": "9.2.17",
+        "isParentAgendaItem": false,
+        "name": "Investitionsplanungen für die öffentliche Infrastruktur voranbringen",
         "result": null,
         "paperReference": null
       },
@@ -55117,8 +55116,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.17 is not in OParl; paper VIII-HP-20343 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.17"
         },
         {
           "check": "result-shown-long-enough",
@@ -55141,8 +55140,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 80,
@@ -55833,10 +55832,10 @@
         "title": "Transparentes und bürgernahes Rathaus durch Bürgerinformation erhalten"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
-        "number": "9.2",
-        "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2222807",
+        "number": "9.2.15",
+        "isParentAgendaItem": false,
+        "name": "Bereits vorhandenes Angebot des kostenlosen Kita- und Schulessens durch das Förderprogramm „Bildung und Teilhabe“ bekannter machen",
         "result": null,
         "paperReference": null
       },
@@ -56468,8 +56467,8 @@
         },
         {
           "check": "agenda-item-in-oparl",
-          "passed": false,
-          "detail": "heading TOP 9.2.15 is not in OParl; paper VIII-HP-20341 does not derive from the parent's paper unknown"
+          "passed": true,
+          "detail": "heading TOP 9.2.15"
         },
         {
           "check": "result-shown-long-enough",
@@ -56492,8 +56491,8 @@
           "detail": "agenda item is no opening or quorum"
         }
       ],
-      "checkStatus": "needs-review",
-      "status": "needs-review"
+      "checkStatus": "provisional",
+      "status": "provisional"
     },
     {
       "index": 82,
@@ -56512,10 +56511,10 @@
         "title": "Investitionsplanungen für die öffentliche Infrastruktur voranbringen"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220310",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218676",
         "number": "9.2",
         "isParentAgendaItem": true,
-        "name": "Weiterführung eines Kinder- und Jugendpsychiatrischen Dienstes (KJSPD) für die Stadt Leipzig über die Pilotphase hinaus (HSK)",
+        "name": "verschiedene Kategorien",
         "result": null,
         "paperReference": null
       },
@@ -57870,10 +57869,10 @@
         "title": "VIIl-HP-BE-20149 30 Stellen für bezahlbares Wohnen und Unterstützung von Mieter*innen (7.579 Unterschriften)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2219912",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2218742",
         "number": "11.2",
         "isParentAgendaItem": false,
-        "name": "Übergangskonzept und Stärkung der operativen Wasserrettung an Leipziger Gewässern:  Stärkung der einsatzfähigen Wasserrettungsstrukturen von DLRG und DRK Wasserwacht bis zur Inbetriebnahme einer stationären Wasserrettungsstation",
+        "name": "Kategorie \"Ordnung/Sicherheit/Sauberkeit\"",
         "result": null,
         "paperReference": null
       },
@@ -59222,10 +59221,10 @@
         "title": "Schülerbeförderung nicht verteuern (HSK)"
       },
       "oparl": {
-        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220221",
+        "agendaItemId": "https://www.leipzig.sitzung-online.de/oparl/agendaItems/2220225",
         "number": "5.21.38",
         "isParentAgendaItem": false,
-        "name": "Schülerbeförderung nicht verteuern (HSK)",
+        "name": "Anhebung der Brauchtumsmittel (HSK)",
         "result": null,
         "paperReference": null
       },
